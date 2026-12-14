@@ -6,7 +6,7 @@
 ![Release](https://img.shields.io/github/v/release/oscararnoldo/legion-del-mal)
 ![Issues](https://img.shields.io/github/issues/oscararnoldo/legion-del-mal)
 ![Último commit](https://img.shields.io/github/last-commit/oscararnoldo/legion-del-mal)
-![Licencia](https://img.shields.io/github/license/fernando-dev85/legion-del-mal)
+![Licencia](https://img.shields.io/github/license/fernando-dev85/legion-del-mal?cacheSeconds=60)
 
 # 🦹‍♂️ La Legión del Mal
 
